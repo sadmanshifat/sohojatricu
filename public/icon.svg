@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="116" fill="url(#emeraldGrad)"/>
+  <defs>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A966C"/>
+      <stop offset="100%" stop-color="#075B45"/>
+    </linearGradient>
+  </defs>
+  <!-- Winding Campus Path & Companion Mark -->
+  <path d="M168 380C168 292 248 280 256 232C264 184 316 168 344 136" stroke="#E8F5EF" stroke-width="34" stroke-linecap="round"/>
+  <path d="M168 380C168 292 248 280 256 232" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 28"/>
+  <!-- Origin Dot (Hall / Campus) -->
+  <circle cx="168" cy="380" r="32" fill="#FFFFFF"/>
+  <circle cx="168" cy="380" r="14" fill="#087F5B"/>
+  <!-- Destination Pin -->
+  <circle cx="344" cy="136" r="38" fill="#FFFFFF"/>
+  <circle cx="344" cy="136" r="16" fill="#075B45"/>
+  <!-- Shared Leaf / Companion Accent -->
+  <path d="M196 172C228 134 278 144 278 144C278 144 268 196 230 208C206 215 180 191 196 172Z" fill="#B6E6D4" fill-opacity="0.92"/>
+</svg>

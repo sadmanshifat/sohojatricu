@@ -1,0 +1,6 @@
+{
+  "name": "সহযাত্রী (SOHOJATRI)",
+  "description": "চট্টগ্রাম বিশ্ববিদ্যালয়ের (চবি) শিক্ষার্থীদের জন্য রাইড-শেয়ারিং এবং নির্ধারিত ভাড়া ক্যালকুলেটর PWA। একই পথে, একসাথে।",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
